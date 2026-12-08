@@ -1,0 +1,3 @@
+﻿  code.c
+D:\ВГТУ\ОПиА\Лабы\lab16\lab16\code.c(320,25): warning C4013: time: нет определения; предполагается "extern" с возвратом типа "int"
+  lab16.vcxproj -> D:\ВГТУ\ОПиА\Лабы\lab16\x64\Debug\lab16.exe
